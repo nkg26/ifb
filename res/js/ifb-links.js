@@ -1,0 +1,17 @@
+const IFB_OFFICIAL_PAGE_LINKS = [
+  { name:"Fridge Double Door", link:"https://www.ifbappliances.com/products/kitchen/refrigerators/double-door"},
+  { name:"Fridge Single Door", link:"https://www.ifbappliances.com/products/kitchen/refrigerators/single-door"},
+  { name:"Dishwasher", link:"https://www.ifbappliances.com/products/kitchen/dishwashers"},
+  { name:"AC", link:"https://www.ifbappliances.com/products/living/air-conditioners"},
+  { name:"WM-WDR", link:"https://www.ifbappliances.com/products/laundry/washing-machine/washer-dryer-refresher"},
+  { name:"WM-Front Load", link:"https://www.ifbappliances.com/products/laundry/washing-machine/front-loader"},
+  { name:"WM-Top Load", link:"https://www.ifbappliances.com/products/laundry/washing-machine/top-loader"},
+  { name:"WM-Cloth Dryers", link:"https://www.ifbappliances.com/products/laundry/dryers"},
+  { name:"MW-Steam Oven", link:"https://www.ifbappliances.com/products/kitchen/microwave/steam-oven"},
+  { name:"MW-Convection", link:"https://www.ifbappliances.com/products/kitchen/microwave/convection"},
+  { name:"MW-Grill", link:"https://www.ifbappliances.com/products/kitchen/microwave/grill"},
+  { name:"MW-Solo", link:"https://www.ifbappliances.com/products/kitchen/microwave/solo"},
+  { name:"MW-Built -IN", link:"https://www.ifbappliances.com/products/kitchen/built-in-appliances"},
+  { name:"Chimney", link:"https://www.ifbappliances.com/products/kitchen/chimneys"},
+  { name:"Built-in-HOB", link:"https://www.ifbappliances.com/products/kitchen/built-in-hobs"},
+];
