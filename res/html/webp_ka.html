@@ -3,31 +3,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kitchen Appiences</title>
+	<link  href="https://nkg26.github.io/ifb/res/html/00_webp.css" rel="stylesheet">
+	<script src="https://nkg26.github.io/ifb/res/html/00_webp.js"></script>
 </head>
 <body>
-<div> <a href="https://nkg26.github.io/NE">Home</a></div>
-	
-<style>img{border:2px solid black; max-height:500px; padding:5px; margin:5px; }</style>
-<style>body{background:none; background-color:gray; }</style>
-<style>div.webp{overflow:auto; max-height:90vh;}</style>
-	<div style="display:block;"> Webp images </div>
+	<div id="my-links"></div>
 	<div class="webp" id="images"></div>
-  </div>
-
-  <script>
-let html='';	
-let A = [];
-A = ['01','02','03']; // washing machine
-	  
-A = ['04','05','06', '07', '08','09','10','11','12','13']; // KA
-
-  for(let i=0;i<A.length;i++){
-	let url = "https://nkg26.github.io/ifb/res/tmp-webp-01/"+A[i]+".webp";
-	html += `<img src='${url}' />`;
-  }
-  document.getElementById('images').innerHTML=html;
-</script>
-
+	<script>
+		let P={};
+		P['version'] = '1.0';
+		P['img-numbers'] = ['04','05','06', '07', '08','09','10','11','12','13']; // KA
+		showWebpPage_V01(P);
+	</script>
 </body>
-
 </html>
